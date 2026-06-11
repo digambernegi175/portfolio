@@ -1,0 +1,63 @@
+/* Scroll Reveal */
+.reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+
+/* ── EXTRA PROFESSIONAL ANIMATIONS ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes floatSoft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+@keyframes glowMove {
+  0%, 100% { opacity: 0.35; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.08); }
+}
+@keyframes shineSweep {
+  0% { transform: translateX(-120%) rotate(18deg); }
+  100% { transform: translateX(160%) rotate(18deg); }
+}
+
+.hero-bg { animation: glowMove 7s ease-in-out infinite; }
+.hero-content { animation: fadeUp 0.9s ease both; }
+.hero-stats .stat-item { animation: fadeUp 0.8s ease both; }
+.hero-stats .stat-item:nth-child(1) { animation-delay: 0.18s; }
+.hero-stats .stat-item:nth-child(2) { animation-delay: 0.32s; }
+.hero-stats .stat-item:nth-child(3) { animation-delay: 0.46s; }
+.about-avatar { animation: floatSoft 4.5s ease-in-out infinite; }
+.about-avatar::after {
+  content: '';
+  position: absolute;
+  top: -45%;
+  left: -35%;
+  width: 40%;
+  height: 190%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent);
+  animation: shineSweep 5s ease-in-out infinite;
+  pointer-events: none;
+}
+.info-card, .skill-tag, .edu-card, .contact-item, .exp-card {
+  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease, background 0.28s ease;
+}
+.info-card:hover, .edu-card:hover, .exp-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.24);
+}
+.skill-tag:hover { transform: translateY(-3px); }
+.btn-primary, .btn-ghost, .form-submit { position: relative; overflow: hidden; }
+.btn-primary::after, .btn-ghost::after, .form-submit::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent);
+  transform: translateX(-120%);
+}
+.btn-primary:hover::after, .btn-ghost:hover::after, .form-submit:hover::after {
+  transform: translateX(120%);
+  transition: transform 0.55s ease;
+}
+.reveal { opacity: 0; transform: translateY(34px); transition: opacity 0.75s ease, transform 0.75s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }

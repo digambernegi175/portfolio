@@ -1,0 +1,29 @@
+/* Experience */
+#experience { background: var(--surface); }
+    .exp-card {
+      background: var(--card-bg); border: 1px solid var(--border);
+      border-radius: 16px; padding: 2rem; max-width: 860px;
+      position: relative; overflow: hidden;
+    }
+    .exp-card::before {
+      content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+      width: 3px; background: linear-gradient(180deg, var(--accent), var(--accent2));
+      border-radius: 3px;
+    }
+    .exp-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem; }
+    .exp-role { font-family: 'Syne', sans-serif; font-size: 1.2rem; font-weight: 700; color: var(--white); }
+    .exp-company { color: var(--accent2); font-size: 0.9rem; font-weight: 500; margin-top: 0.25rem; }
+    .exp-badge {
+      background: rgba(108,99,255,0.12); border: 1px solid rgba(108,99,255,0.3);
+      color: var(--accent2); font-size: 0.75rem; font-weight: 600;
+      padding: 0.35rem 0.85rem; border-radius: 100px;
+      white-space: nowrap;
+    }
+    .exp-list { list-style: none; display: flex; flex-direction: column; gap: 0.65rem; }
+    .exp-list li {
+      font-size: 0.9rem; color: var(--muted); line-height: 1.6;
+      padding-left: 1.25rem; position: relative;
+    }
+    .exp-list li::before {
+      content: '→'; position: absolute; left: 0; color: var(--accent); font-size: 0.75rem;
+    }

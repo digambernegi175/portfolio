@@ -1,0 +1,22 @@
+/* Skills */
+#skills { background: var(--bg); }
+    .skills-layout { display: grid; grid-template-columns: 1fr 2fr; gap: 3rem; align-items: start; }
+    .skill-category { margin-bottom: 2.5rem; }
+    .skill-cat-title {
+      font-family: 'Syne', sans-serif;
+      font-size: 0.95rem; font-weight: 700;
+      color: var(--accent2); margin-bottom: 1rem;
+      padding-bottom: 0.5rem; border-bottom: 1px solid var(--border);
+    }
+    .skill-tags { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+    .skill-tag {
+      background: var(--surface2); border: 1px solid var(--border);
+      color: var(--text); font-size: 0.8rem; font-weight: 500;
+      padding: 0.4rem 0.9rem; border-radius: 8px;
+      transition: border-color 0.2s, color 0.2s, background 0.2s;
+      cursor: default;
+    }
+    .skill-tag:hover {
+      border-color: var(--accent); color: var(--accent2);
+      background: rgba(108,99,255,0.1);
+    }
