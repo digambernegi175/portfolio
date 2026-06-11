@@ -2,8 +2,7 @@
 
 This is my personal portfolio website.
 
-## Live Website
-Coming soon...
+## Live Portfoilo
 
 ## Tech Used
 - HTML
